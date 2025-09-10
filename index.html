@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aadhaar QR Verifier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1 class="app-title">🔐 Aadhaar QR Verifier</h1>
+    <p class="subtitle">Secure • Reliable • Instant Verification</p>
+
+    <!-- Tabs -->
+    <div class="tab-container">
+      <button class="tab-btn active" id="uploadTab">📂 Upload QR</button>
+      <button class="tab-btn" id="scannerTab">📷 Live Scanner</button>
+    </div>
+
+    <!-- Upload Section -->
+    <div id="uploadSection" class="tab-content active">
+      <input type="file" id="qrFile" accept="image/*">
+      <canvas id="canvas" hidden></canvas>
+    </div>
+
+    <!-- Scanner Section -->
+    <div id="scannerSection" class="tab-content">
+      <button id="startScanner">📷 Start Live QR Scanner</button>
+      <div id="reader"></div>
+    </div>
+<!-- Manual Aadhaar Validation Card -->
+<div class="card" id="manualCard">
+  <h2>Manual Aadhaar Validation</h2>
+<input type="text" id="aadhaarInput" placeholder="Enter 12-digit Aadhaar Number" maxlength="14">
+
+  <div style="margin-top:10px;">
+    <button id="validateBtn">Validate</button>
+  </div>
+  <p id="aadhaarValidationResult" style="margin-top:10px;"></p>
+</div>
+
+    <!-- Results -->
+    <div id="result"></div>
+  </div>
+
+  <!-- JS libraries -->
+  <script src="https://unpkg.com/jsqr/dist/jsQR.js"></script>
+  <script src="https://unpkg.com/html5-qrcode"></script>
+  <script src="script.js"></script>
+
+  
+</body>
+<div class="app-container">
+  <!-- your existing content -->
+  
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        © 2024 Copyright:
+        <a href="https://lancealot.tech/" class="footer-link">Lancealot.tech</a>
+      </div>
+      <div class="footer-right">
+        Designed & Managed By 
+        <a href="https://naveenk1013.github.io/Portfolio/" class="footer-link">Naveen Kumar</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+</html>
